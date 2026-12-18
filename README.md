@@ -75,7 +75,7 @@ $N \ge M_0$, with $\delta > 0$.
    same block with no common element are determined by the difference of their sums, by the
    $B_{2k}$ property. Pairs with a common element are few by step 1.
 4. Summation by parts. If $c_i \ge 0$ and $(c_0 + \dots + c_{j-1})^2 \ge b j$ for all $j \le v$,
-   then $\sum_{i<v} c_i^2 \ge (b/4) H_v$, where $H_v$ is the $v$-th harmonic number.
+   then $\sum_{i< v} c_i^2 \ge (b/4) H_v$, where $H_v$ is the $v$-th harmonic number.
 5. Steps 2 to 4 give $\delta H_v \le 4\,k!^2 K$ for every large $v$, which is false since
    $H_v \to \infty$. So for every $\varepsilon > 0$ the ratio is below $\varepsilon$ infinitely
    often. The ratio is nonnegative, and this gives `liminf = 0` in Lean's sense.
