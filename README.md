@@ -66,17 +66,17 @@ the statement $\liminf = 0$. Write $h = 2k$ and suppose that $A(N)^h \ge \delta 
 $N \ge M_0$, with $\delta > 0$.
 
 1. A trivial bound. The $h$-multisets of $A \cap [1,N]$ have distinct sums at most $hN$, so
-   $A(N)^h \le h!\,(hN + 1)$.
+   $A(N)^h \le h!\thinspace (hN + 1)$.
 2. Blocks. Fix $v$ and put $n = v^{2k-1}$. Sort the $k$-multisets $X$ of $A \cap [1, vn]$ into
    blocks by $\lfloor \Sigma X / (kn + 1) \rfloor$ and let $c_i$ be the size of block $i$. The
    first $j$ blocks contain every $k$-multiset of $A \cap [1, jn]$, so
-   $(c_0 + \dots + c_{j-1})^2 \ge (\delta n / k!^2)\, j$ for $1 \le j \le v$.
+   $(c_0 + \dots + c_{j-1})^2 \ge (\delta n / k!^2)\thinspace  j$ for $1 \le j \le v$.
 3. An energy bound. $\sum_i c_i^2 \le K n$, with $K$ depending only on $k$. Two multisets in the
    same block with no common element are determined by the difference of their sums, by the
    $B_{2k}$ property. Pairs with a common element are few by step 1.
 4. Summation by parts. If $c_i \ge 0$ and $(c_0 + \dots + c_{j-1})^2 \ge b j$ for all $j \le v$,
    then $\sum_{i< v} c_i^2 \ge (b/4) H_v$, where $H_v$ is the $v$-th harmonic number.
-5. Steps 2 to 4 give $\delta H_v \le 4\,k!^2 K$ for every large $v$, which is false since
+5. Steps 2 to 4 give $\delta H_v \le 4\thinspace k!^2 K$ for every large $v$, which is false since
    $H_v \to \infty$. So for every $\varepsilon > 0$ the ratio is below $\varepsilon$ infinitely
    often. The ratio is nonnegative, and this gives `liminf = 0` in Lean's sense.
 
@@ -136,12 +136,12 @@ Corrections are welcome.
 
 - S. Chen, *On Sidon sequences of even orders*, Acta Arith. 64 (1993), 325–330.
   [doi:10.4064/aa-64-4-325-330](https://doi.org/10.4064/aa-64-4-325-330)
-- S. Chen, *A note on $B_{2k}$ sequences*, J. Number Theory 56 (1996), 1–3.
+- S. Chen, A note on $B_{2k}$ sequences, J. Number Theory 56 (1996), 1–3.
   [doi:10.1006/jnth.1996.0001](https://doi.org/10.1006/jnth.1996.0001)
 - R. K. Guy, *Unsolved Problems in Number Theory*, 3rd ed., Springer, 2004, problem C11.
-- J. C. M. Nash, *On $B_4$-sequences*, Canad. Math. Bull. 32 (1989), 446–449.
+- J. C. M. Nash, On $B_4$-sequences, Canad. Math. Bull. 32 (1989), 446–449.
   [doi:10.4153/CMB-1989-064-2](https://doi.org/10.4153/CMB-1989-064-2)
-- L. Rackham and P. Šarka, *$B_h$ sequences in higher dimensions*, Electron. J. Combin. 17 (2010),
+- L. Rackham and P. Šarka, $B_h$ sequences in higher dimensions, Electron. J. Combin. 17 (2010),
   R35. [doi:10.37236/306](https://doi.org/10.37236/306)
 - A. Stöhr, *Gelöste und ungelöste Fragen über Basen der natürlichen Zahlenreihe. II*,
   J. Reine Angew. Math. 194 (1955), 111–140. (Erdős's result for $h = 2$.)
